@@ -395457,14 +395457,14 @@ async function persistNoteDraft(api2, current, target, read) {
 // package.json
 var package_default = {
   name: "qiaomu-publish-dsh",
-  version: "0.1.11",
+  version: "0.1.12",
   private: true,
   type: "module",
   description: "Qiaomu Publish for DeepSeek Harness",
   license: "MIT",
   engines: {
     node: "^24.22.3 || >=26.13.1",
-    dsh: "0.4.0-rc.1"
+    dsh: "0.4.0-rc.1 || 0.4.0-rc.2"
   },
   exports: {
     ".": "./index.js",
@@ -395514,7 +395514,7 @@ var package_default = {
   },
   peerDependencies: {
     "@deepseek-ai/cordis": "4.3.0",
-    "@deepseek-ai/dsh-typert-protocol": "0.4.0-rc.1"
+    "@deepseek-ai/dsh-typert-protocol": "0.4.0-rc.1 || 0.4.0-rc.2"
   },
   peerDependenciesMeta: {
     "@deepseek-ai/cordis": {
